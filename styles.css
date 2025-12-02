@@ -1,0 +1,32 @@
+body {
+
+    margin-top: 150px;
+    background: rgb(46, 45, 45);
+    
+   
+}
+.mypic {
+    width: 150px;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 10%;
+}
+.business-card {
+    
+    width: 400px;
+    text-align: center; 
+    margin: 0 auto;
+    justify-content: space-around;
+    border: 1px solid white;
+    border-radius: 15px;
+    color: aliceblue;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+
+    background-color: rgb(0, 0, 0);
+    box-shadow: 0 4px 4px rgba(218, 13, 181, 0.347);
+    text-shadow: 0 4px 10px rgba(171, 79, 187, 0.847);
+
+    padding: 20px;
+    display: flex;
+}
+
